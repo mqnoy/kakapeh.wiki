@@ -9,8 +9,10 @@ konfigurasi database berada di **config/aplikasi_config.ini**
 > db_password=
 
 
-sesuaikan dengan konfigurasi database kamu ,jika ingin mengganti selain dengan mengubah file ini bisa melalui frame pengaturan
-[pengaturan.png]
+sesuaikan dengan konfigurasi database kamu ,jika ingin mengganti selain dengan mengubah file ini bisa melalui frame pengaturan bisa kamu temukan di : menu>pengaturan>database
+
+![frame pengaturan](https://github.com/mqnoy/kakapeh/blob/master/git_images/frame_pengaturan.png)
+
 
 
 ## application
